@@ -1,0 +1,16 @@
+name: .github
+id: ari:cloud:compass:13c4a0ce-7daf-42f1-ab94-dcef71c51b52:component/dc30fe4d-5e07-41e2-9c8d-0830059560fd/6d6c4b9e-dec3-4b6b-a4ce-d71b4a570297
+description: Modelos de issue padrão da organização
+configVersion: 1
+typeId: SERVICE
+fields:
+  tier: 4
+links:
+  - name: null
+    type: REPOSITORY
+    url: https://github.com/preks-blockchain/.github
+relationships:
+  DEPENDS_ON: []
+labels:
+  - source:github
+customFields: null
