@@ -1,0 +1,42 @@
+name: Fatia
+description: Uma entrega de até 1 dia, com «pronto quando» testável. A triagem da originação confere estes campos.
+title: "<Repo/área>: <o que muda, do ponto de vista de quem usa>"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Nada de dado pessoal aqui.** Sem CPF, e-mail, telefone, nome de cliente, número de processo ou segredo. Use dado sintético ou o id interno.
+        A issue entra no quadro em «A triar», e a originação completa o Épico, a Prioridade e o pai. Quem promove para «A fazer» é o CPTO.
+  - type: textarea
+    id: contexto
+    attributes:
+      label: Contexto
+      description: Por que isto importa agora. Cite o código como arquivo:linha no ref (develop/main) e a decisão ou issue de origem.
+    validations:
+      required: true
+  - type: textarea
+    id: oque
+    attributes:
+      label: O que fazer
+      description: O comportamento novo, não a implementação. Uma fatia cabe em 1 dia; se não cabe, divida.
+    validations:
+      required: true
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Pronto quando
+      description: Critérios testáveis, como teste que reprova sem a mudança, print em dev ou leitura no banco com o papel real. Evite «conferido» sem dizer como.
+      value: |
+        - [ ] 
+    validations:
+      required: true
+  - type: textarea
+    id: fora
+    attributes:
+      label: Fora
+      description: O que fica de fora de propósito (e onde mora, se já tiver issue).
+  - type: input
+    id: epico
+    attributes:
+      label: Épico ou issue-pai
+      description: Link da issue-épico, se você souber. Se não souber, deixe vazio, que a triagem completa.

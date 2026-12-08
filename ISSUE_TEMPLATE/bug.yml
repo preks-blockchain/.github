@@ -1,0 +1,48 @@
+name: Bug
+description: Algo que funcionava, ou deveria funcionar, e não funciona.
+title: "Bug: <onde> — <o que acontece>"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Nada de dado pessoal aqui.** Sem CPF, e-mail, telefone, nome de cliente, número de processo, token ou segredo, nem em print ou log. Tarje antes de colar.
+        Suspeita de vazamento de dado ou de segredo: avise o CPTO na hora, fora da issue.
+  - type: dropdown
+    id: ambiente
+    attributes:
+      label: Ambiente
+      options: [dev, homolog/stg, produção]
+    validations:
+      required: true
+  - type: textarea
+    id: aconteceu
+    attributes:
+      label: O que aconteceu
+      description: Inclua a versão ou o commit, se souber (por exemplo, o /health).
+    validations:
+      required: true
+  - type: textarea
+    id: esperado
+    attributes:
+      label: O que era esperado
+    validations:
+      required: true
+  - type: textarea
+    id: reproduzir
+    attributes:
+      label: Como reproduzir
+      value: |
+        1. 
+    validations:
+      required: true
+  - type: textarea
+    id: evidencia
+    attributes:
+      label: Evidência (tarjada)
+      description: Print, trecho de log ou id de requisição, sem dado pessoal.
+  - type: textarea
+    id: pronto
+    attributes:
+      label: Pronto quando
+      description: Opcional. Por exemplo, «teste de regressão que reprova hoje e passa com o conserto».
